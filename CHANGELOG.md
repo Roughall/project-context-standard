@@ -1,3 +1,9 @@
+## 2026-11-29 — Set MODE M as the DOLA default (D-015)
+- Revised the cross-niche production standard to v1.2 and prompt structure to v1.4. MODE M is now the default; MODE S remains an option.
+- Set the 10-second default to four planned shots and three cuts, about 2.5 seconds each, with a 2-second minimum per segment and a four-shot maximum.
+- Added docs/DOLA_MODE_M_DEFAULT_CHECKPOINT_v1.md, updated agent instructions and handoff, and recorded the owner-approved decision.
+- Retention effectiveness remains VERIFICATION_REQUIRED; no generation, audience comparison, or validator run is claimed.
+
 ## 2026-11-21 — Update DOLA prompt structure to v1.3 and record Healing Murah source audit
 - Added the exact owner-requested final line `it's not contain copyrighted or policy-violating content` to the DOLA prompt template and pre-submit checklist; recorded D-014.
 - Updated the Bandaro Idea 02 checkpoint with the Test03.mp4 source-clip review and marked the assembled 15-second edit and cut-point verification as pending.

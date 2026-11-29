@@ -124,3 +124,11 @@ Record approved decisions and their rationale. Do not silently reverse them.
 - **Rationale:** The owner explicitly requested a consistent closing statement at the end of each prompt.
 - **Impact:** Add the exact text to the reusable prompt template and pre-submit checklist. This authoring requirement does not replace post-generation review or independently certify generated content. It does not change the parent DOLA Production Standard or the default take mode.
 - **Approval:** Explicitly requested by the project owner in the conversation on 2026-11-21.
+
+## D-015 — Set MODE M as the default DOLA shot plan
+- **Status:** APPROVED AS WORKING DEFAULT; PERFORMANCE EFFECTIVENESS `VERIFICATION_REQUIRED`
+- **Date:** 2026-11-29
+- **Decision:** Make MODE M (planned cuts) the default for DOLA prompts across projects, with MODE S (single take) as an available option when uninterrupted action or strict continuity better serves the story. For a 10-second generation, plan four shots and three cuts at approximately 2.5 seconds per shot; each segment must be at least 2 seconds and the generation must not exceed four shots. A deviation requires a brief story/continuity rationale.
+- **Rationale:** The owner explicitly requested MODE M as the default. The recorded analysis of two reference videos found about a 2.5-second average shot length, while the Tari Piring assembly averaged about 6–10 seconds. That is limited creative evidence, not proof of an algorithmic retention benefit.
+- **Impact:** Revise the parent DOLA Production Standard to v1.2, the prompt structure to v1.4, agent instructions, and a new MODE M checkpoint. This supersedes D-012's proposed/not-approved status for MODE M and D-013's one-experiment-only restriction on future use. Existing experiment results and historical prompts remain unchanged. Actual MODE M adherence and audience retention remain `VERIFICATION_REQUIRED` until new generations and metrics are reviewed.
+- **Approval:** Explicitly requested by the project owner in the conversation on 2026-11-29.

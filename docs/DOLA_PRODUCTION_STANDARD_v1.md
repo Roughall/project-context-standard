@@ -1,8 +1,8 @@
-# DOLA Production Standard v1.1
+# DOLA Production Standard v1.2
 
 - **Status:** APPROVED — MANDATORY CROSS-NICHE STANDARD
-- **Revision:** v1.1 adds a mandatory AI-character disclosure at the beginning of every DOLA prompt. v1.0 reference, shot-control, and continuity requirements remain in force.
-- **Date:** 2026-11-10
+- **Revision:** v1.2 sets MODE M as the default shot plan for 10-second generations, with MODE S as an alternative. v1.1 disclosure and v1.0 reference, shot-control, and continuity requirements remain in force.
+- **Date:** 2026-11-29
 - **Scope:** Every DOLA-assisted video project, channel, niche, genre, subject, object, and environment in this workspace.
 - **Authority:** This is the parent production standard. Niche/content checkpoints define creative strategy; they do not override this standard unless a formally approved revision is recorded.
 
@@ -64,7 +64,7 @@ Never mark an asset READY until the actual file is available and intended for at
 
 ## 5. Shot-controlled prompt contract
 
-Direct DOLA shot by shot, not with a whole-story prompt that expects autonomous film direction. Each generation should normally contain one primary continuous action.
+Direct DOLA shot by shot, not with a whole-story prompt that expects autonomous film direction. MODE M (planned cuts) is the default. For a 10-second generation, plan four shots and three cuts at about 2.5 seconds per shot. Each shot segment must be at least 2 seconds, and a 10-second generation must not exceed four shots. These timing values are an authoring baseline to test, not a guarantee of viewer retention. MODE S (one continuous take) is an option when uninterrupted action or strict continuity better serves the story; record the reason for choosing it. Each MODE M segment contains one primary visible action.
 
 Every shot prompt must specify:
 
@@ -79,7 +79,7 @@ Every shot prompt must specify:
 9. Relevant negative constraints: e.g. no cut, montage, extra subject, object substitution, unapproved text, or visual redesign.
 10. Output style, aspect ratio, and frame orientation.
 
-Do not overload a short clip with unrelated actions, multiple scene changes, or unnecessary camera moves. Text that requires exact spelling, price, stock ID, or typography should normally be added in editing.
+Do not overload a short clip with unrelated actions or unnecessary camera moves. Every planned cut must advance the story or clarify an action. Text that requires exact spelling, price, stock ID, or typography should normally be added in editing.
 
 ## 6. Story gate
 
@@ -87,7 +87,7 @@ Before generation, define the episode's hook, central question/conflict, progres
 
 ## 7. Continuity and approval gates
 
-For sequential shots:
+For sequential DOLA generations (separate clips) that continue the same scene:
 1. Generate and review one shot at a time.
 2. Approve the preceding shot before generating the next.
 3. Use the actual approved final frame as a continuity reference when the next shot continues that scene.
@@ -121,6 +121,8 @@ For sequential shots:
 
 ## 8. How this standard relates to changing niches
 
+- The current cross-niche shot-mode default is MODE M under D-015 and the linked `docs/DOLA_MODE_M_DEFAULT_CHECKPOINT_v1.md`; MODE S remains an option.
+
 - **This standard stays stable** when a project changes niche, genre, channel, audience, or content theme.
 - **A content checkpoint may change** the story, subject, objects, location, tone, runtime, platform, and creative objective.
 - The new content checkpoint must link to this standard and state that it remains mandatory.
@@ -130,13 +132,13 @@ For sequential shots:
 ## 9. Prompt template
 
 - **MANDATORY FIRST TEXT — AI CHARACTER DISCLOSURE:** insert the exact disclosure from Section 2 before all other prompt text; add the real-animal/product clarification for authentic source footage.
-- **SHOT ID / TARGET DURATION:**
+- **SHOT ID / TARGET DURATION / MODE:** default to MODE M; for 10 seconds plan 4 shots, 3 cuts, about 2.5 seconds per shot, with each segment at least 2 seconds and no more than 4 shots. MODE S is an option when justified by continuity or uninterrupted action.
 - **STORY PURPOSE:**
 - **ACTUAL ATTACHED REFERENCES:** subject / object / environment / storyboard / continuity; name each actual file and role
 - **STARTING STATE:**
 - **ONE PRIMARY ACTION (chronological):**
 - **ENDING STATE:**
-- **CAMERA:** shot size / angle / movement / framing constraints
+- **SHOT PLAN / CAMERA:** for every planned shot, state time range, shot size, angle, visible action, camera movement, and cut point; MODE S specifies one continuous setup.
 - **PHYSICAL LOGIC & SAFETY:**
 - **CONTINUITY LOCKS:**
 - **NEGATIVE CONSTRAINTS:**

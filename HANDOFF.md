@@ -5,6 +5,7 @@
 - Before drafting prompts, inspect the asset map and attach actual files through supported DOLA reference inputs. Never treat labels, filenames, or text descriptions as attached images. Mark missing assets MISSING and request/prepare them before generation.
 - Every prompt must begin with the exact AI-character disclosure in Section 2 of the standard. For authentic real-animal/product footage, add the required clarification that the footage is real and must not be replaced by AI-generated imagery.
 - `AGENTS.md` enforces this rule. Changing the standard requires a versioned decision, not a niche pivot.
+- MODE M is now the working default under D-015: four planned shots and three cuts per 10-second generation, about 2.5 seconds per shot, minimum 2 seconds per shot, maximum four. MODE S remains an option when uninterrupted action or strict continuity is a better fit. Retention effectiveness remains unverified.
 
 ## Current objective
 Maintain repository-first project context and continue the Video_AI reference-video study while keeping the separate Bandaro Betta.ID pilot and DOLA video-production work resumable.
@@ -32,7 +33,7 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 
 ## Misi Mustahil update (Klip A and Klip B) and prompt structure
 - Klip A (problem) and Klip B (solution) were generated as 10 s, 9:16 clips on separate accounts and reviewed (section 10 of `docs/DOLA_SHOT_CONTROLLED_PRODUCTION_CHECKPOINT_v1.md`). Neither is approved. Older Klip 1 items under "DOLA project — next actions" predate these clips and are superseded here.
-- Decision D-008 adopts `docs/DOLA_PROMPT_STRUCTURE_STANDARD_v1.md` (subordinate to the parent standard): disclosure first, actual attached references, start state from the previous clip's actual final frame, Mode S by default, observable-cause beats, hold at most 1 s, explicit end pose, 10-point acceptance gate. Use it when writing the gorengan Generate 1 and Generate 2 prompts as well.
+- Decision D-008 adopts `docs/DOLA_PROMPT_STRUCTURE_STANDARD_v1.md` (subordinate to the parent standard): disclosure first, actual attached references, start state from the previous clip's actual final frame, Mode M by default (four shots / three cuts per 10 seconds), with Mode S available when continuity requires it, observable-cause beats, hold at most 1 s, explicit end pose, 10-point acceptance gate. Use it when writing the gorengan Generate 1 and Generate 2 prompts as well.
 - Next for Misi Mustahil: assemble and review the 15-second edit (Klip A 0-6.5 s plus Klip B about 0-8.5 s): trim the static hold, match color, blur or cover the license plate, add hook, strategy, and CTA overlays. Do not show an overloaded vehicle being ridden; a Part 2 should end at arrival.
 
 ## Cross-agent workflow
@@ -43,7 +44,7 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 - Checkpoint: `docs/TARI_PIRING_DOLA_CHECKPOINT_v1.md`. Clips 01 to 03 were generated and reviewed; a raw 30.21 s assembly with voice-over exists. Working averages: Clip 01 v2 about 7.1, Clip 02 v2 about 7.4, Clip 03 v1 about 7.9 out of 10; the assembly about 6.2/10 on content structure. Clip 01 v3 was reported worse than v2 and not audited. Nothing is approved for publication by these records.
 - Prompt rules are v1.2 (D-011): R9 to R12, R8 downgraded, gate item 14 (audio check) in `docs/DOLA_PROMPT_STRUCTURE_STANDARD_v1.md`. Generated audio appeared in two of four clips despite instructions, so always plan to mute or replace it in editing.
 - Shot-variety analysis (D-012): `docs/VIDEO_AI_SHOT_VARIETY_REFERENCE_ANALYSIS_v1.md`. Two reference videos averaged about 2.5 s per shot with 14 to 17 shots, word-by-word captions, a keyword CTA, and an audio bed; the assembly has 3 clips and a 6 to 10 s average. Findings are hypotheses; test by A/B.
-- Next: owner decision on re-edit versus new production and on Mode M; then audit the result.
+- Next: owner decision on re-edit versus new production; use the D-015 MODE M default for new prompts, then audit the result. MODE M effectiveness remains unverified.
 
 ## Video_AI reference-study next actions
 1. Transcribe and listen to all four reference audio tracks to assess hook, script structure, voice delivery, pacing, emphasis, and CTA wording.
@@ -72,6 +73,7 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 - `docs/TARI_PIRING_DOLA_CHECKPOINT_v1.md` — Tari Piring Clips 01 to 03, the assembled video audit, scores, and the prompts as run.
 - `docs/VIDEO_AI_SHOT_VARIETY_REFERENCE_ANALYSIS_v1.md` — shot-variety analysis of two reference videos (hypotheses) and the gap against the Tari Piring assembly.
 - `docs/DOLA_PROMPT_STRUCTURE_STANDARD_v1.md` — fixed DOLA prompt section order, beat rules, acceptance gate, template, checklist (subordinate to the parent standard).
+- `docs/DOLA_MODE_M_DEFAULT_CHECKPOINT_v1.md` — D-015 working default: four planned shots per 10-second generation, with MODE S as an option and performance validation pending.
 - `docs/VIDEO_AI_REFERENCE_VIDEO_ANALYSIS_CHECKPOINT_v1.md` — four reference-video observations, attribution limits, proposed hybrid workflow, and next experiments.\n- `docs/GORENGAN_VISUAL_EXPLAINER_DOLA_EXPERIMENT_CHECKPOINT_v1.md` — 20-second two-generation gorengan Visual Explainer experiment, reference map, timed VO, prompts' shot plan, and review gates.
 - `docs/DOLA_PRODUCTION_STANDARD_v1.md` — mandatory parent DOLA production rules across all niches and themes.
 - `docs/BANDARO_BETTA_INDONESIAN_15S_NICHE_CHECKPOINT_v1.md` — latest working niche, five series, pilot scripts, inventory alignment, conversion path, and measurement.
@@ -86,6 +88,7 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 - Bandaro niche performance and sales conversion remain unverified until pilots are published and measured.
 - Placeholder fish IDs must not be published; replace them with real inventory identifiers.
 - Competitor uniqueness of previous Video_AI formats has not been established.
+- MODE M's retention effectiveness has not been established; the four-shot plan is a working default pending generation and audience-data review.
 - DOLA Klip 1 still requires targeted regeneration and reference matching.
 - Exact source applications and full voice-over characteristics of the four reference videos remain unknown pending further evidence.
 - Full repository validation remains pending.
