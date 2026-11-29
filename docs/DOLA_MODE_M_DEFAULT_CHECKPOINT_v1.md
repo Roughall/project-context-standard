@@ -1,13 +1,14 @@
-# DOLA MODE M Default Checkpoint v1.0
+# DOLA MODE M Default Checkpoint v1.1
 
 - **Date:** 2026-11-29
-- **Status:** APPROVED AS WORKING AUTHORING DEFAULT; EFFECTIVENESS VERIFICATION_REQUIRED
+- **Revision:** v1.1 records one temporary D-016 five-shot/four-cut experiment; v1.0 established the four-shot default under D-015.
+- **Status:** Four-shot MODE M default APPROVED; five-shot experiment APPROVED FOR ONE TEMPORARY TEST; EFFECTIVENESS VERIFICATION_REQUIRED
 - **Decision:** D-015
 - **Scope:** Future DOLA prompts across projects. This checkpoint changes the default shot plan, not the mandatory reference, disclosure, continuity, safety, and review requirements in the parent standard.
 
 ## 1. Approved default
 
-Use MODE M (planned cuts) by default. For a 10-second generation, plan four shots and three cuts, approximately 2.5 seconds per shot. Every segment must be at least 2 seconds; do not exceed four shots in a 10-second generation. A prompt may use fewer than four MODE M shots when uninterrupted continuity or the story clearly benefits; state the reason.
+Use MODE M (planned cuts) by default. For a 10-second generation, plan four shots and three cuts, approximately 2.5 seconds per shot. Every segment must be at least 2 seconds. Four shots is the normal maximum; a five-shot/four-cut plan is allowed only for the single temporary D-016 experiment below. A prompt may use fewer than four MODE M shots when uninterrupted continuity or the story clearly benefits; state the reason.
 
 Use MODE S (single continuous take) as an available alternative when an uninterrupted action, clear cause-and-effect, or strict continuity is more important than planned visual changes. State why MODE S fits the shot.
 
@@ -39,7 +40,13 @@ Adjust the beat assignment to the story; the required point is a planned shot ma
 - Do not write “no cuts” alongside multiple planned setups.
 - Review the generated clip for shot count, cut points, reference match, continuity, action clarity, artifacts, audio, and watermark before claiming compliance.
 
-## 4. Validation plan
+## 4. Temporary five-shot experiment (D-016)
+
+This is one temporary MODE M test, not a replacement for the four-shot default. For one 10-second generation, plan **five shots and four cuts**, with shot boundaries at 2, 4, 6, and 8 seconds. Each shot is approximately 2 seconds. The test is intended to assess whether the faster sequence remains visually clear and controllable; it does not presume a retention benefit.
+
+Use the usual shot-by-shot requirements, actual reference map, continuity locks, disclosure, safety, and review gate. Keep one primary visible action per shot. Check the actual shot count and boundaries, first-frame hook, action legibility, continuity, end pose, artifacts, audio, and watermark. Do not generalize this one test to other projects or update the default without reviewing evidence and recording a new decision.
+
+## 5. Validation plan
 
 For a comparable MODE M/MODE S experiment, keep topic, script, references, runtime, and editing conditions as similar as possible. Record:
 - whether the requested shot count and cut timing appeared;

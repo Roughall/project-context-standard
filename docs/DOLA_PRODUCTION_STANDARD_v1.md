@@ -1,7 +1,7 @@
-# DOLA Production Standard v1.2
+# DOLA Production Standard v1.3
 
 - **Status:** APPROVED — MANDATORY CROSS-NICHE STANDARD
-- **Revision:** v1.2 sets MODE M as the default shot plan for 10-second generations, with MODE S as an alternative. v1.1 disclosure and v1.0 reference, shot-control, and continuity requirements remain in force.
+- **Revision:** v1.3 retains the four-shot MODE M default and permits a temporary, owner-approved, checkpointed five-shot experiment for a 10-second generation. v1.2 shot-mode, v1.1 disclosure, and v1.0 reference, shot-control, and continuity requirements remain in force.
 - **Date:** 2026-11-29
 - **Scope:** Every DOLA-assisted video project, channel, niche, genre, subject, object, and environment in this workspace.
 - **Authority:** This is the parent production standard. Niche/content checkpoints define creative strategy; they do not override this standard unless a formally approved revision is recorded.
@@ -64,7 +64,7 @@ Never mark an asset READY until the actual file is available and intended for at
 
 ## 5. Shot-controlled prompt contract
 
-Direct DOLA shot by shot, not with a whole-story prompt that expects autonomous film direction. MODE M (planned cuts) is the default. For a 10-second generation, plan four shots and three cuts at about 2.5 seconds per shot. Each shot segment must be at least 2 seconds, and a 10-second generation must not exceed four shots. These timing values are an authoring baseline to test, not a guarantee of viewer retention. MODE S (one continuous take) is an option when uninterrupted action or strict continuity better serves the story; record the reason for choosing it. Each MODE M segment contains one primary visible action.
+Direct DOLA shot by shot, not with a whole-story prompt that expects autonomous film direction. MODE M (planned cuts) is the default. For a 10-second generation, plan four shots and three cuts at about 2.5 seconds per shot. Each shot segment must be at least 2 seconds. Four shots is the normal maximum; a single temporary experiment may use five shots and four cuts only when approved by the owner and recorded in a project checkpoint. That exception does not change the four-shot default. These timing values are an authoring baseline to test, not a guarantee of viewer retention. MODE S (one continuous take) is an option when uninterrupted action or strict continuity better serves the story; record the reason for choosing it. Each MODE M segment contains one primary visible action.
 
 Every shot prompt must specify:
 

@@ -132,3 +132,11 @@ Record approved decisions and their rationale. Do not silently reverse them.
 - **Rationale:** The owner explicitly requested MODE M as the default. The recorded analysis of two reference videos found about a 2.5-second average shot length, while the Tari Piring assembly averaged about 6–10 seconds. That is limited creative evidence, not proof of an algorithmic retention benefit.
 - **Impact:** Revise the parent DOLA Production Standard to v1.2, the prompt structure to v1.4, agent instructions, and a new MODE M checkpoint. This supersedes D-012's proposed/not-approved status for MODE M and D-013's one-experiment-only restriction on future use. Existing experiment results and historical prompts remain unchanged. Actual MODE M adherence and audience retention remain `VERIFICATION_REQUIRED` until new generations and metrics are reviewed.
 - **Approval:** Explicitly requested by the project owner in the conversation on 2026-11-29.
+
+## D-016 — Approve one temporary five-shot MODE M experiment
+- **Status:** APPROVED FOR ONE TEMPORARY TEST ONLY; EXECUTION AND EFFECTIVENESS `VERIFICATION_REQUIRED`
+- **Date:** 2026-11-29
+- **Decision:** Add one experimental 10-second MODE M plan with five shots and four cuts at approximately 2 seconds per shot to `docs/DOLA_MODE_M_DEFAULT_CHECKPOINT_v1.md`. MODE M's cross-project default remains four shots and three cuts under D-015; MODE S remains an available alternative.
+- **Rationale:** The owner asked whether five shots/four cuts could make better use of a 10-second generation and approved temporarily updating the checkpoint. Five two-second segments fill the generation while preserving the existing two-second minimum.
+- **Impact:** Update the parent standard to v1.3 and prompt structure to v1.5 so the checkpointed exception is explicit. This authorizes one test only; it does not establish improved retention or change the general default. Review shot compliance and, if published, audience retention before considering broader adoption.
+- **Approval:** Explicitly approved by the project owner in the conversation on 2026-11-29.

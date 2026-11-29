@@ -1,3 +1,8 @@
+## 2026-11-29 — Record one temporary MODE M five-shot experiment (D-016)
+- Added a single 10-second test plan with five shots and four cuts at approximately 2 seconds each.
+- Kept the cross-project default at four shots; revised the production and prompt standards to v1.3 and v1.5 to permit only this checkpointed exception.
+- Execution and retention effectiveness remain `VERIFICATION_REQUIRED`.
+
 ## 2026-11-29 — Set MODE M as the DOLA default (D-015)
 - Revised the cross-niche production standard to v1.2 and prompt structure to v1.4. MODE M is now the default; MODE S remains an option.
 - Set the 10-second default to four planned shots and three cuts, about 2.5 seconds each, with a 2-second minimum per segment and a four-shot maximum.

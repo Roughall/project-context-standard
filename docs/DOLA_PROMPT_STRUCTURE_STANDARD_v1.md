@@ -1,8 +1,8 @@
-# DOLA Prompt Structure and Beat Rules v1.4
+# DOLA Prompt Structure and Beat Rules v1.5
 
-- **Status:** APPROVED AS WORKING AUTHORING STANDARD (decisions D-008, D-009, D-011, D-014, and D-015). MODE M is the working default; its retention effectiveness is `VERIFICATION_REQUIRED`.
-- **Revision history:** v1.0 (2026-11-10) initial structure from Misi Mustahil Klip A/B. v1.1 (2026-11-14) adds rules R1 to R8 and gate items 11 to 13 from the Tari Piring Clip 01 comparison. v1.2 (2026-11-17) adds R9 to R12, downgrades R8 to a guideline, and adds gate item 14 from the Tari Piring Clip 02, Clip 03, and assembled-video reviews. v1.3 (2026-11-21) requires the exact owner-requested final prompt line: `it's not contain copyrighted or policy-violating content`. v1.4 (2026-11-29) sets MODE M as the default, MODE S as an option, and four shots per 10-second generation as the default plan (D-015).
-- **Parent standard:** [`DOLA_PRODUCTION_STANDARD_v1.md`](DOLA_PRODUCTION_STANDARD_v1.md) (v1.2). This document is subordinate to it, adds prompt-writing and review rules, and does not waive or weaken any parent requirement (actual attached references, reference map, AI-character disclosure, shot-by-shot control, continuity, gates).
+- **Status:** APPROVED AS WORKING AUTHORING STANDARD (decisions D-008, D-009, D-011, D-014, D-015, and D-016). MODE M is the working default; its retention effectiveness is `VERIFICATION_REQUIRED`.
+- **Revision history:** v1.0 (2026-11-10) initial structure from Misi Mustahil Klip A/B. v1.1 (2026-11-14) adds rules R1 to R8 and gate items 11 to 13 from the Tari Piring Clip 01 comparison. v1.2 (2026-11-17) adds R9 to R12, downgrades R8 to a guideline, and adds gate item 14 from the Tari Piring Clip 02, Clip 03, and assembled-video reviews. v1.3 (2026-11-21) requires the exact owner-requested final prompt line: `it's not contain copyrighted or policy-violating content`. v1.4 (2026-11-29) sets MODE M as the default, MODE S as an option, and four shots per 10-second generation as the default plan (D-015). v1.5 (2026-11-29) records a one-off owner-approved five-shot/four-cut experiment without changing that default (D-016).
+- **Parent standard:** [`DOLA_PRODUCTION_STANDARD_v1.md`](DOLA_PRODUCTION_STANDARD_v1.md) (v1.3). This document is subordinate to it, adds prompt-writing and review rules, and does not waive or weaken any parent requirement (actual attached references, reference map, AI-character disclosure, shot-by-shot control, continuity, gates).
 - **Companion evidence:** `DOLA_SHOT_CONTROLLED_PRODUCTION_CHECKPOINT_v1.md` section 10 (Misi Mustahil) and `TARI_PIRING_DOLA_CHECKPOINT_v1.md` (Tari Piring), and `VIDEO_AI_SHOT_VARIETY_REFERENCE_ANALYSIS_v1.md` (shot-variety hypotheses, proposed only).
 - **Basis:** Observations from reviewed generations, not a validated model of DOLA behavior.
 
@@ -28,7 +28,7 @@ Every prompt uses these labels in this order. (R) means required.
 
 ## 3. Take modes
 
-**MODE M — planned cuts (working default, approved by D-015).** For a 10-second generation, plan four shots and three cuts at about 2.5 seconds per shot. Each shot segment must be at least 2 seconds; do not exceed four shots per 10 seconds. Fewer than four shots may be used when continuity or the story clearly benefits; record the reason. For every shot, specify its time range, shot size, angle, one visible action, camera movement, and cut point. These are authoring defaults to test, not proven retention rules. Never write "no cuts" together with several camera setups; that contradiction caused the failure seen in Klip B.
+**MODE M — planned cuts (working default, approved by D-015).** For a 10-second generation, plan four shots and three cuts at about 2.5 seconds per shot. Each shot segment must be at least 2 seconds. Four shots is the normal maximum; a temporary five-shot/four-cut plan is allowed only when a project checkpoint records the owner-approved experiment (D-016). Fewer than four shots may be used when continuity or the story clearly benefits; record the reason. For every shot, specify its time range, shot size, angle, one visible action, camera movement, and cut point. These are authoring defaults to test, not proven retention rules. Never write "no cuts" together with several camera setups; that contradiction caused the failure seen in Klip B.
 
 **MODE S — single take (available option).** Use one continuous take when uninterrupted action, cause-and-effect clarity, or strict continuity better serves the story. Specify shot size, angle, height, lens look, focus, and which camera movements are allowed or forbidden. For people-action clips, a locked or near-locked camera is a sensible starting point. One declared camera move may be used when tied to the beats (rule R6). State why MODE S is selected instead of the default.
 
@@ -119,7 +119,7 @@ STORY PURPOSE: [what this clip must show]
 REFERENCE MAP (actually attached, mapped to shot IDs): START-01 = [first frame] | CHAR-001 = [role] | PROP-001 = [role] | ENV-001 = [role] | CONT-001 = [previous actual final frame]
 START STATE (0 s): [observable facts from the image actually used: camera side, positions, pose, props, background, light]
 SHOT PLAN / CAMERA:
-  MODE M, 10 seconds (default): four shots and three cuts; about 2.5 seconds each; each shot at least 2 seconds; maximum four shots.
+  MODE M, 10 seconds (default): four shots and three cuts; about 2.5 seconds each; each shot at least 2 seconds. Temporary D-016 experiment only: five shots/four cuts at 2 seconds each.
   Shot 1 0.0-2.5 s: [shot size / angle / one visible action / camera]
   Shot 2 2.5-5.0 s: [shot size / angle / one visible action / camera]
   Shot 3 5.0-7.5 s: [shot size / angle / one visible action / camera]
@@ -142,7 +142,7 @@ it's not contain copyrighted or policy-violating content
 - [ ] Disclosure is the first text of the prompt.
 - [ ] Every image in the reference map is actually attached; missing ones are marked MISSING. The first-frame image is named `START-xxx`.
 - [ ] Start state is written from the image actually used (R1) or from the previous clip's actual final frame.
-- [ ] Mode declared; MODE M is the default. For a 10-second generation, plan four shots and three cuts, about 2.5 seconds each, with no segment under 2 seconds and no more than four shots. If using fewer MODE M shots or MODE S, record the story/continuity reason. No contradictory "no cuts" instruction.
+- [ ] Mode declared; MODE M is the default. For a 10-second generation, plan four shots and three cuts, about 2.5 seconds each, with no segment under 2 seconds. A five-shot/four-cut exception is allowed only for the owner-approved, checkpointed D-016 experiment. If using fewer MODE M shots or MODE S, record the story/continuity reason. No contradictory "no cuts" instruction.
 - [ ] Every beat has an observable cause and effect, quantified where it demonstrates skill (R5, R8); no inner-state verbs.
 - [ ] Payoff visible by 8.5 s; no hold block; end pose written (R4, B6).
 - [ ] Widest element fits the end frame with margin; the span widens only after the final framing (R2, R7).
@@ -156,7 +156,7 @@ it's not contain copyrighted or policy-violating content
 
 ## 9. Limitations
 
-- D-015 adopts MODE M as the working authoring default, with four shots per 10-second generation. This is not evidence that MODE M improves retention; compare audience metrics and shot compliance before claiming effectiveness.
+- D-015 adopts MODE M as the working authoring default, with four shots per 10-second generation. D-016 allows one temporary five-shot/four-cut experiment only. This is not evidence that MODE M improves retention; compare audience metrics and shot compliance before claiming effectiveness.
 
 The required final prompt line is a user-specified prompt footer; it does not replace the post-generation acceptance gate or independently verify a generated output.
 
