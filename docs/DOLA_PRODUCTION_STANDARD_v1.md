@@ -78,8 +78,15 @@ Every shot prompt must specify:
 8. Continuity locks: what must not change, disappear, duplicate, teleport, or switch sides.
 9. Relevant negative constraints: e.g. no cut, montage, extra subject, object substitution, unapproved text, or visual redesign.
 10. Output style, aspect ratio, and frame orientation.
+11. Audio plan: request the intended sound and VO guide, including script and timing; label DOLA VO as replaceable when another AI will create the final track.
 
 Do not overload a short clip with unrelated actions or unnecessary camera moves. Every planned cut must advance the story or clarify an action. Text that requires exact spelling, price, stock ID, or typography should normally be added in editing.
+
+### Audio and voice-over requirements
+
+Every DOLA prompt must include an `AUDIO` section that requests the intended sound and a voice-over guide, unless the user explicitly asks for a silent/no-voice result. Include the VO script, language, delivery, and timing, and describe sound effects, ambience, and music as appropriate to the scene.
+
+If another AI will generate the final voice-over, still request DOLA's voice-over as a replaceable guide track for timing and performance. Do not omit it or default to muting audio merely because a replacement is planned. Review the generated audio; if the active DOLA interface cannot generate audio or the result is unusable, state that limitation and specify the post-production plan. Never claim sound or VO was generated without listening to the output.
 
 ## 6. Story gate
 
@@ -142,6 +149,7 @@ For sequential DOLA generations (separate clips) that continue the same scene:
 - **PHYSICAL LOGIC & SAFETY:**
 - **CONTINUITY LOCKS:**
 - **NEGATIVE CONSTRAINTS:**
+- **AUDIO:** request the intended sound and VO guide; include the exact VO script, language, delivery, timing, and scene-appropriate sound effects/ambience/music. Keep DOLA VO as a replaceable guide if another AI will create the final VO; do not default to mute.
 - **OUTPUT STYLE / ASPECT RATIO:**
 
 ## 10. Limits and evidence
