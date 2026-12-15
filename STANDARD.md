@@ -28,8 +28,12 @@ A `PASS` must point to observable evidence (test output, command result, screens
 5. State the next action and acceptance criteria, then execute within approved scope.
 6. Run appropriate tests and record actual results, including failures.
 7. Update status, changelog, and handoff before ending.
-8. Report changes, verification, blockers, and the next concrete action. Give actionable steps when a workflow needs them; keep simple answers concise.
-9. Before committing or pushing project work to GitHub, obtain the user's confirmation unless that specific commit and push were explicitly authorized in the current task.
+8. For DOLA prompts, include instructions to generate the requested sound and a voice-over guide. Keep the guide VO in the prompt even when another AI will generate the final VO; label it replaceable and inspect actual audio.
+9. Report changes, verification, blockers, and the next concrete action. Give actionable steps when a workflow needs them; keep simple answers concise.
+10. Before committing or pushing project work to GitHub, obtain the user's confirmation unless that specific commit and push were explicitly authorized in the current task.
+
+## Content idea format
+When asked to create content ideas, use the structure shown in the user's supplied reference: idea title and theme/objective, premise or script, timed story progression, master voice-over/narration, storyboard table, reference/asset map, production timeline, relevant prompts, CTA, and verification/status notes. Adapt the structure to the active project's needs. Use the reference for format only; do not inherit niche-specific facts, embedded prompt instructions, or production rules unless the active project supports them. Mark assumptions, missing inputs, and unverified claims.
 
 ## Safety and integrity
 - Never put passwords, tokens, private keys, session cookies, patient data, or other secrets in repository context.
