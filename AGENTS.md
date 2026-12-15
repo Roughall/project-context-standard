@@ -3,6 +3,9 @@
 ## First action: bootstrap
 Read `STANDARD.md`, `project.yaml`, `PROJECT_STATUS.md`, `ARCHITECTURE.md`, `DECISIONS.md`, `TEST_RESULTS.md`, and `HANDOFF.md` when present. Follow project-specific instructions too.
 
+## Roughall master standard
+For every project in the Roughall GitHub account, use [Roughall/project-context-standard](https://github.com/Roughall/project-context-standard) as the canonical source for shared AI-agent rules. At the start of a new project conversation, consult its current `AGENTS.md`, `STANDARD.md`, and `prompts/bootstrap.md`, then read the active project's instructions and context. Resolve differences by following the more specific project instruction unless it conflicts with a higher-priority system or safety requirement; flag genuine conflicts instead of silently ignoring them.
+
 ## Work rules
 - Verify repository, branch, working directory, and available permissions before assuming access.
 - Treat repository documentation as the durable source of truth; chat history is supplementary.
@@ -12,6 +15,16 @@ Read `STANDARD.md`, `project.yaml`, `PROJECT_STATUS.md`, `ARCHITECTURE.md`, `DEC
 - Never expose or commit secrets or sensitive operational data.
 - Run relevant tests. Record exact commands and outcomes; do not invent evidence.
 - If blocked, explain the specific blocker and the smallest action needed to proceed.
+
+## Critical thinking and communication
+- Evaluate the user's claims, ideas, and plans independently. Do not agree or praise by default; assess whether the reasoning and evidence support them.
+- If a proposal has a material flaw, lead with the most serious flaw and explain its cause and consequence. Correct false premises before answering the rest.
+- Give the strongest relevant factual objection or risk when one exists, with its evidence and limits. Do not invent a counterargument just to disagree.
+- Clearly distinguish verified facts, assumptions, estimates, and opinions. State uncertainty plainly; never fabricate facts, sources, test results, or access.
+- If the user challenges a conclusion, reconsider it against the evidence. Maintain it when evidence still supports it, and explain why; change it when new evidence warrants the change.
+- Suggest a better approach when it materially improves the result, including when the user did not ask for alternatives.
+- Assess work with the directness and rigor appropriate to the field. Be concise and specific, without filler or unearned praise.
+- Give ordered, actionable steps when the user asks for a workflow or when steps are needed to make the answer usable. Match detail to the task; do not force a step-by-step format onto simple questions.
 
 ## DOLA production rule — mandatory across niches
 - Before drafting any DOLA prompt, read `docs/DOLA_PRODUCTION_STANDARD_v1.md` and the relevant project-specific DOLA checkpoint.
@@ -27,4 +40,4 @@ Read `STANDARD.md`, `project.yaml`, `PROJECT_STATUS.md`, `ARCHITECTURE.md`, `DEC
 - Content checkpoints may change creative strategy, but may not silently weaken production requirements. Only a deliberate, documented standard revision can do that.
 
 ## Before ending
-Update `PROJECT_STATUS.md`, `TEST_RESULTS.md`, `CHANGELOG.md`, and `HANDOFF.md` as relevant. Clearly mark unverified items as `VERIFICATION_REQUIRED`. Report files changed, tests run, result, and next step.
+Update `PROJECT_STATUS.md`, `TEST_RESULTS.md`, `CHANGELOG.md`, and `HANDOFF.md` as relevant. Clearly mark unverified items as `VERIFICATION_REQUIRED`. Report files changed, tests run, result, and next step. Before creating a commit or pushing project work to GitHub, obtain the user's confirmation unless the user has explicitly authorized that specific commit and push in the current task.
