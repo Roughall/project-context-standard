@@ -26,6 +26,9 @@ For every project in the Roughall GitHub account, use [Roughall/project-context-
 - Assess work with the directness and rigor appropriate to the field. Be concise and specific, without filler or unearned praise.
 - Give ordered, actionable steps when the user asks for a workflow or when steps are needed to make the answer usable. Match detail to the task; do not force a step-by-step format onto simple questions.
 
+## Content idea format
+Whenever asked to create content ideas, follow the structure demonstrated by the user's supplied reference document. For each idea, include a clear title and theme/objective, premise or script, timed story progression, master voice-over or narration, a storyboard table, a reference/asset map, a production timeline, relevant prompts or production instructions, a CTA, and verification/status notes. Adapt these sections to the project's platform, duration, tools, and workflow; omit elements that do not apply. Treat the reference as a writing-format example only: do not copy its niche-specific facts, prompt instructions, or production rules into another project unless the active project instructions or evidence independently support them. Mark assumptions, missing inputs, and unverified claims.
+
 ## DOLA production rule — mandatory across niches
 - Before drafting any DOLA prompt, read `docs/DOLA_PRODUCTION_STANDARD_v1.md` and the relevant project-specific DOLA checkpoint.
 - Begin every DOLA prompt with the exact AI-character disclosure in Section 2 of the parent standard. Apply it to fictional AI-generated human and animal characters; when authentic real-animal/product footage appears, append the required clarification so the real footage is never falsely labelled AI-created.
@@ -36,6 +39,7 @@ For every project in the Roughall GitHub account, use [Roughall/project-context-
 - Follow `docs/CROSS_AGENT_CHANGE_PROTOCOL_v1.md` when applying or auditing a change pack from another agent.
 - Use MODE M by default for DOLA generations. For a 10-second generation, the default is 4 shots and 3 cuts at about 2.5 seconds per shot; each segment must be at least 2 seconds. Do not exceed 4 shots except for a temporary, owner-approved experiment recorded in a checkpoint, which may specify 5 shots and 4 cuts. Use MODE S as an option when uninterrupted action or strict continuity serves the story better. Treat retention effectiveness as unverified until measured.
 - Direct DOLA shot by shot; include starting state, one primary action per planned shot, ending state, camera, continuity locks, and relevant negatives.
+- Include an AUDIO section in every DOLA prompt that requests the intended sound and voice-over guide, with script, language, delivery, timing, and sound design (such as sound effects, ambience, or music as appropriate). Keep requesting DOLA's guide voice-over even when another AI will generate the final voice-over; label it as a replaceable guide track. Do not default to suppressing or muting audio. If the active DOLA interface cannot generate audio or the result is unusable, state that limitation and specify the post-production replacement; never claim audio was generated without listening to it.
 - Preserve actual sale-product footage as the source of truth; do not generate a replacement that misrepresents the product.
 - Content checkpoints may change creative strategy, but may not silently weaken production requirements. Only a deliberate, documented standard revision can do that.
 
