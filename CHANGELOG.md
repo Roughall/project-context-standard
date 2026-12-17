@@ -1,3 +1,9 @@
+## 2026-12-17 — Add Cupang educational content checkpoint
+- Added `docs/CUPANG_EDUCATIONAL_CONTENT_CHECKPOINT_v1.md` after reviewing 16 screenshots visible in the Box Cupang folder.
+- Consolidated repeated/continued chats into 10 question groups and packaged them as short-form educational video ideas with Indonesian VO drafts, timed progression, storyboard, asset map, CTA, and verification gates.
+- Preserved the owner’s constraint: only approved real fish/object/environment references; no AI-created or redesigned fish, characters, objects, or environments. Chat screenshots remain research sources and are not cleared for public display.
+- Medical, compatibility, feeding, acclimation, shipping, live-inventory, and asset verification remain pending. No final DOLA prompt, video, or publication is claimed.
+
 ## 2026-11-29 — Record one temporary MODE M five-shot experiment (D-016)
 - Added a single 10-second test plan with five shots and four cuts at approximately 2 seconds each.
 - Kept the cross-project default at four shots; revised the production and prompt standards to v1.3 and v1.5 to permit only this checkpointed exception.

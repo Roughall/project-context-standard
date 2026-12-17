@@ -112,3 +112,13 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 - Exact compliance with four shots, three cuts, reference matching, and the 5-second split remains `VERIFICATION_REQUIRED`; the assembled 15-second edit has not been reviewed. Do not claim Mode M effectiveness or approve publication.
 - Intended final edit remains DOLA source 0–5 s, authentic betta footage 5–10 s, then DOLA source 5–10 s; final runtime 15 s. Keep actual fish footage authentic.
 - Prompt Structure Standard v1.3 requires the exact final prompt line `it's not contain copyrighted or policy-violating content`. Test03 was generated before this footer update.
+
+
+## Cupang educational content — working checkpoint (2026-12-17)
+- Checkpoint: `docs/CUPANG_EDUCATIONAL_CONTENT_CHECKPOINT_v1.md`.
+- Source: 16 screenshot files visible in Box folder https://app.box.com/folder/448177086823, reviewed and deduplicated into 10 customer-question topics.
+- The checkpoint includes 10 packaged educational concepts, Indonesian sample VO, timed progression/storyboard, reference/asset maps, CTAs, and verification gates.
+- Do not treat seller chat replies as verified care or medical advice. Verify health, compatibility, feeding, acclimation, salt, and shipping claims with topic-appropriate sources.
+- Do not publish customer handles, chat UI, order details, or customer-submitted video without separate clearance.
+- Only use the exact approved real fish/object/environment assets. Missing assets remain MISSING; no generated or redesigned fish, character, object, or environment.
+- Next: select one pilot; select/attach actual reference assets; verify its factual answer and complete the DOLA shot-by-shot pack, audio/VO guide, and acceptance gates if DOLA will be used. No production or publication has occurred.
