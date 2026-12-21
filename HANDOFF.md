@@ -122,3 +122,11 @@ Maintain repository-first project context and continue the Video_AI reference-vi
 - Do not publish customer handles, chat UI, order details, or customer-submitted video without separate clearance.
 - Only use the exact approved real fish/object/environment assets. Missing assets remain MISSING; no generated or redesigned fish, character, object, or environment.
 - Next: select one pilot; select/attach actual reference assets; verify its factual answer and complete the DOLA shot-by-shot pack, audio/VO guide, and acceptance gates if DOLA will be used. No production or publication has occurred.
+
+
+## Bandaro ketapang product clips — comparative review
+- Checkpoint: `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md`.
+- Clip01.mp4 and Clip02.mp4 from Box `Projects/Advertise/Betta/Raw` were visually sampled. Both are about 10 s, vertical 9:16, and show a Dola AI watermark.
+- Clip01 has a leaf-use hassle hook and an extract bottle reveal; Clip02 has a positive reaction and product/aquarium view. These read as product advertising, distinct from the current entertainment-led Bandaro pilot direction and the question-answer Cupang checkpoint.
+- Full transcript/audio, prompt and attached references, exact cuts, product-use/effectiveness claims, full CTA, and performance metrics remain `VERIFICATION_REQUIRED`.
+- Next: confirm product label/use details and the intended campaign objective; then write a timed script and shot-by-shot storyboard for the selected content format. Do not publish unverified care/product claims.
