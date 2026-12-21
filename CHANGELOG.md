@@ -68,6 +68,12 @@
 
 # Changelog
 
+## 2026-12-21 — Compare Bandaro ketapang Clip01 and Clip02 with Cupang/Bandaro checkpoints
+- Added `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md` with sampled visual observations, reconstructed story beats, fit against existing script/format/production guidance, and verification limits.
+- Updated `PROJECT_STATUS.md`, `TEST_RESULTS.md`, and `HANDOFF.md`; product claims, full transcript, prompt/cut compliance, and audience performance remain unverified.
+- Verification: GitHub read-back planned; local repository validator was not run because the GitHub connector is being used rather than a local checkout.
+
+
 ## 2026-11-09 — Add retention-first Indonesian Shorts formats checkpoint v1.0
 - Added `docs/RETENTION_FIRST_INDONESIAN_SHORTS_FORMATS_CHECKPOINT_v1.md`.
 - Captured five repeatable formats: Sidang Warga, Misi Mustahil Orang Indonesia, Tebak Sebelum Terungkap, 1 Benda 5 Bencana, and Pilihan yang Salah.
