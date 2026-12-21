@@ -2,7 +2,7 @@
 
 - **Project:** Project Context Standard
 - **Overall status:** IN_PROGRESS
-- **Last updated:** 2026-12-17
+- **Last updated:** 2026-12-21
 - **DOLA prompt disclosure:** Standard v1.1 requires the AI-character disclosure as the first text of every DOLA prompt, with an explicit exception/clarification for authentic real-animal and product footage.
 - **Mandatory production rule:** DOLA Production Standard v1.3 is the parent, cross-niche rule for every DOLA project and content theme. MODE M is the working default; for a 10-second generation the default plan is four shots and three cuts. See `docs/DOLA_PRODUCTION_STANDARD_v1.md` and decision D-015.
 
@@ -10,6 +10,7 @@
 Maintain reusable repository-first context and agent handoff standards.
 
 ## Verified state
+- Added `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md` after reviewing Clip01.mp4 and Clip02.mp4 from Box against the Cupang/Bandaro scripts, creative direction, and DOLA standards. Both are approximately 10 s vertical product-promotion clips; full transcript, exact prompts/cuts, claim verification, and audience performance remain `VERIFICATION_REQUIRED`.
 - Added `docs/CUPANG_EDUCATIONAL_CONTENT_CHECKPOINT_v1.md` from 16 Box screenshots visible in the Cupang folder. It consolidates customer questions into 10 educational video concepts. It is a working ideation checkpoint; medical/compatibility claims, current inventory facts, and all production reference assets remain `VERIFICATION_REQUIRED`.
 - Tari Piring (30-second project, three 10-second generations): Clips 01 to 03 were generated and reviewed, and a raw 30.21 s assembly with voice-over exists. Working averages: Clip 01 v2 about 7.1, Clip 02 v2 about 7.4, Clip 03 v1 about 7.9 out of 10. The assembly scores about 6.2/10 on content structure (no hook text, label, subtitles, or CTA; one setting; average shot length about 6 to 10 s versus about 2.5 s in two reference videos). Clip 01 v3 was reported worse than v2 and not audited. DOLA prompt structure is v1.5 (D-011, D-014, D-015, D-016); the shot-variety analysis remains supporting hypothesis only (D-012). Nothing is approved for publication by these records.
 - DOLA prompt structure and beat rules v1.0 added (`docs/DOLA_PROMPT_STRUCTURE_STANDARD_v1.md`, decision D-008) as a subordinate companion to the parent standard. Misi Mustahil Klip A (problem) and Klip B (solution) were generated as 10 s, 9:16 clips and reviewed: Klip A had a strong frame-one hook but a weak fit-failure beat and a 3 s static hold; Klip B had a legible loading sequence but about four cuts, a start state that did not match the continuity frame, a basket not seen in Klip A, and no end pose. Neither is approved; the 15-second edit is not yet assembled.
@@ -52,6 +53,7 @@ Maintain reusable repository-first context and agent handoff standards.
 | Review Misi Mustahil Klip A and Klip B (9:16, 10 s) | VERIFICATION_REQUIRED | Reviewed from extracted frames; see `TEST_RESULTS.md`; not approved; reference likeness unverified |
 | Validate DOLA Klip 1 prompt adherence (horizontal 16:9 iteration) | VERIFICATION_REQUIRED | Second generation reviewed; partial compliance only. Targeted regeneration still required |
 | Validate revised DOLA workflow across the pilot | VERIFICATION_REQUIRED | Klip 1 is not approved; later shots and full-story payoff remain unverified |
+| Compare Bandaro ketapang product clips against Cupang/Bandaro checkpoints | VERIFICATION_REQUIRED | Sampled-frame review documented in `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md`; full transcript, prompts, exact cut audit, product-claim verification, and performance data remain pending. |
 | Run repository validator | PASS (basic) | `python scripts/validate_context.py` returned PASS on `main` at `ab933b1`; it checks only file presence and manifest top-level keys, and `project.yaml` still has placeholder values |
 | Record Bandaro Idea 02 “Healing Murah Meriah” prompt and review source clip | PASS (source audit recorded) / VERIFICATION_REQUIRED (final edit and exact cut/split checks) | `docs/BANDARO_IDEA02_HEALING_DOLA_TEST_CHECKPOINT_v1.md`, D-013; source scores are subjective; authentic fish insert and final 15-second edit remain pending |
 
