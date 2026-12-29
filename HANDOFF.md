@@ -11,6 +11,7 @@
 Maintain repository-first project context and continue the Video_AI reference-video study while keeping the separate Bandaro Betta.ID pilot and DOLA video-production work resumable.
 
 ## Current state
+- Open-outfit character references: see `docs/OPEN_OUTFIT_CHARACTER_REFERENCE_CHECKPOINT_v1.md`. Attach the owner's original character sheet directly (no intermediate reference generation), frame the scene as a neutral instruction/fashion demonstration with wide full-body shots, describe the outfit factually without sheet body-data, and lock the outfit tied/in place. YG-01 passed unchanged this way on 2026-12-29 after the intermediate-reference route was blocked; repeatability is `VERIFICATION_REQUIRED`.
 - `CHATGPT_UPDATE_PACK.md` v3 was applied to `main` in a single commit (the commit that adds `docs/CROSS_AGENT_CHANGE_PROTOCOL_v1.md`). It is not closed until Claude's audit of `main` is recorded; the earlier preflight-only records in `TEST_RESULTS.md` remain as history.
 - Repository: `Roughall/project-context-standard`
 - Branch: `main`

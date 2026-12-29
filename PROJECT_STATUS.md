@@ -2,7 +2,7 @@
 
 - **Project:** Project Context Standard
 - **Overall status:** IN_PROGRESS
-- **Last updated:** 2026-12-21
+- **Last updated:** 2026-12-29
 - **DOLA prompt disclosure:** Standard v1.1 requires the AI-character disclosure as the first text of every DOLA prompt, with an explicit exception/clarification for authentic real-animal and product footage.
 - **Mandatory production rule:** DOLA Production Standard v1.3 is the parent, cross-niche rule for every DOLA project and content theme. MODE M is the working default; for a 10-second generation the default plan is four shots and three cuts. See `docs/DOLA_PRODUCTION_STANDARD_v1.md` and decision D-015.
 
@@ -10,6 +10,7 @@
 Maintain reusable repository-first context and agent handoff standards.
 
 ## Verified state
+- Added `docs/OPEN_OUTFIT_CHARACTER_REFERENCE_CHECKPOINT_v1.md` after the YG-01 yoga generation (2026-12-29): the sheet-outfit version was blocked when intermediate references were generated first, then passed unchanged when the owner's original character sheet was attached directly with neutral fitness-instruction framing, wide full-body shots, factual outfit wording, and the robe locked tied in place. Verified once; repeatability remains `VERIFICATION_REQUIRED`.
 - Added `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md` after reviewing Clip01.mp4 and Clip02.mp4 from Box against the Cupang/Bandaro scripts, creative direction, and DOLA standards. Both are approximately 10 s vertical product-promotion clips; full transcript, exact prompts/cuts, claim verification, and audience performance remain `VERIFICATION_REQUIRED`.
 - Added `docs/CUPANG_EDUCATIONAL_CONTENT_CHECKPOINT_v1.md` from 16 Box screenshots visible in the Cupang folder. It consolidates customer questions into 10 educational video concepts. It is a working ideation checkpoint; medical/compatibility claims, current inventory facts, and all production reference assets remain `VERIFICATION_REQUIRED`.
 - Tari Piring (30-second project, three 10-second generations): Clips 01 to 03 were generated and reviewed, and a raw 30.21 s assembly with voice-over exists. Working averages: Clip 01 v2 about 7.1, Clip 02 v2 about 7.4, Clip 03 v1 about 7.9 out of 10. The assembly scores about 6.2/10 on content structure (no hook text, label, subtitles, or CTA; one setting; average shot length about 6 to 10 s versus about 2.5 s in two reference videos). Clip 01 v3 was reported worse than v2 and not audited. DOLA prompt structure is v1.5 (D-011, D-014, D-015, D-016); the shot-variety analysis remains supporting hypothesis only (D-012). Nothing is approved for publication by these records.

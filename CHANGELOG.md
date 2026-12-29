@@ -1,3 +1,8 @@
+## 2026-12-29 — Add open-outfit character reference checkpoint
+- Added `docs/OPEN_OUTFIT_CHARACTER_REFERENCE_CHECKPOINT_v1.md` recording the YG-01 evidence: athletic-wear version generated; sheet-outfit version blocked via intermediate reference generation; sheet-outfit version generated unchanged from the original character sheet attached directly.
+- Recorded the key notes for why the successful attempt passed (direct sheet reference, explicit non-sexual instruction context, wide full-body framing, factual outfit description without body-data, outfit locked in place, clinical beat-by-beat action) plus a reusable prompt pattern and failure-handling rules.
+- Verified once on one character/outfit/tool; repeatability remains `VERIFICATION_REQUIRED`. No outfit change or covering is required by this checkpoint.
+
 ## 2026-12-17 — Add Cupang educational content checkpoint
 - Added `docs/CUPANG_EDUCATIONAL_CONTENT_CHECKPOINT_v1.md` after reviewing 16 screenshots visible in the Box Cupang folder.
 - Consolidated repeated/continued chats into 10 question groups and packaged them as short-form educational video ideas with Indonesian VO drafts, timed progression, storyboard, asset map, CTA, and verification gates.
