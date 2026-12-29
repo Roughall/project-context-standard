@@ -140,3 +140,11 @@ Record approved decisions and their rationale. Do not silently reverse them.
 - **Rationale:** The owner asked whether five shots/four cuts could make better use of a 10-second generation and approved temporarily updating the checkpoint. Five two-second segments fill the generation while preserving the existing two-second minimum.
 - **Impact:** Update the parent standard to v1.3 and prompt structure to v1.5 so the checkpointed exception is explicit. This authorizes one test only; it does not establish improved retention or change the general default. Review shot compliance and, if published, audience retention before considering broader adoption.
 - **Approval:** Explicitly approved by the project owner in the conversation on 2026-11-29.
+
+## D-017 — Approve cupang hidden-sacrifice story structure with owner references
+- **Status:** APPROVED AS A WORKING STORY CHECKPOINT; PRODUCTION AND PERFORMANCE `VERIFICATION_REQUIRED`
+- **Date:** 2026-12-29
+- **Decision:** Adopt the structure in `docs/CUPANG_HIDDEN_SACRIFICE_STORY_CHECKPOINT_v1.md` for a roughly 6-minute Indonesian cupang narrative: a father who appears anti-hobby is misjudged for secretly changing the betta's water, then revealed through layered, logical daily care and a shared-care reconciliation.
+- **Rationale:** The structure preserves the emotional mechanism of hidden sacrifice / misjudgment-to-revelation while changing the concrete conflict, suspicious action, sacrifice, reveal method, and payoff from the brick reference story. The father's quiet care is relatable, visually repeatable, and compatible with truthful betta-care details.
+- **Impact:** Core beats, fair-play clues, reveal order, and emotional payoff are locked; dialogue, humour, camera execution, and reference-specific details remain flexible. Assistant-invented names and designs are placeholders only. Production must map role slots to the owner's prepared character-model, object, and environment references and attach actual files before generation. This decision does not approve a script, storyboard, prompt pack, generated video, or publication.
+- **Approval:** Explicitly approved by the project owner in the conversation on 2026-12-29, with the instruction to preserve creativity and use the owner's prepared character model, object, and environment references instead of assistant-created characters.

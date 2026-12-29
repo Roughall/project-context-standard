@@ -1,3 +1,8 @@
+## 2026-12-29 — Add cupang hidden-sacrifice story checkpoint
+- Added `docs/CUPANG_HIDDEN_SACRIFICE_STORY_CHECKPOINT_v1.md` recording the owner-approved misjudgment-to-revelation structure: a father who appears anti-hobby is secretly providing logical daily betta care, revealed in layers after the keeper misjudges the pre-dawn water changes.
+- Recorded the owner's reference-first constraint: assistant-invented characters/designs are placeholders only; production must use the owner's prepared character-model, object, and environment references. Core beats and reveal order are locked, while dialogue, humour, camera execution, and reference-specific details remain flexible.
+- Exact reference-file mapping, timed script, storyboard, generation, publication, and audience performance remain `VERIFICATION_REQUIRED`.
+
 ## 2026-12-29 — Add open-outfit character reference checkpoint
 - Added `docs/OPEN_OUTFIT_CHARACTER_REFERENCE_CHECKPOINT_v1.md` recording the YG-01 evidence: athletic-wear version generated; sheet-outfit version blocked via intermediate reference generation; sheet-outfit version generated unchanged from the original character sheet attached directly.
 - Recorded the key notes for why the successful attempt passed (direct sheet reference, explicit non-sexual instruction context, wide full-body framing, factual outfit description without body-data, outfit locked in place, clinical beat-by-beat action) plus a reusable prompt pattern and failure-handling rules.
