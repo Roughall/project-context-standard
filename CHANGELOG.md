@@ -1,3 +1,9 @@
+## 2026-12-31 — Add video-to-skill and sends-per-reach checkpoint (interim)
+- Added `docs/VIDEO_TO_SKILL_AND_SENDS_PER_REACH_CHECKPOINT_v1.md` recording two installed, discovery-verified Muse custom skills built from Box folder `452187375869` reference videos.
+- `video_to_skill` (from `skill.mp4`, 26 s): inventory the source, extract transcript and frame evidence, distil the framework instead of dumping a transcript, install into Muse custom skills with timestamped `references/sources.md`, then review and verify discovery. The external Lum1104/video-to-skill repo code was not run or copied; running the original engine remains an owner decision.
+- `viral_sends_per_reach` (from `hits.mp4`, 41 s, first end-to-end run of `video_to_skill`): viral potential is judged by sends per reach, not follower count; 100 viewers with 10 senders is the source's example of a really good video, not an official threshold. Every cupang script must name who would send it, who they would send it to, and why, before posting.
+- Script audit (09/20/01), published-video sends-per-reach measurement, long-material runs, and `Lizard king anim.mp4` remain `VERIFICATION_REQUIRED`.
+
 ## 2026-12-29 — Add cupang hidden-sacrifice story checkpoint
 - Added `docs/CUPANG_HIDDEN_SACRIFICE_STORY_CHECKPOINT_v1.md` recording the owner-approved misjudgment-to-revelation structure: a father who appears anti-hobby is secretly providing logical daily betta care, revealed in layers after the keeper misjudges the pre-dawn water changes.
 - Recorded the owner's reference-first constraint: assistant-invented characters/designs are placeholders only; production must use the owner's prepared character-model, object, and environment references. Core beats and reveal order are locked, while dialogue, humour, camera execution, and reference-specific details remain flexible.

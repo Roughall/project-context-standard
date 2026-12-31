@@ -2,7 +2,7 @@
 
 - **Project:** Project Context Standard
 - **Overall status:** IN_PROGRESS
-- **Last updated:** 2026-12-29
+- **Last updated:** 2026-12-31
 - **DOLA prompt disclosure:** Standard v1.1 requires the AI-character disclosure as the first text of every DOLA prompt, with an explicit exception/clarification for authentic real-animal and product footage.
 - **Mandatory production rule:** DOLA Production Standard v1.3 is the parent, cross-niche rule for every DOLA project and content theme. MODE M is the working default; for a 10-second generation the default plan is four shots and three cuts. See `docs/DOLA_PRODUCTION_STANDARD_v1.md` and decision D-015.
 
@@ -10,6 +10,7 @@
 Maintain reusable repository-first context and agent handoff standards.
 
 ## Verified state
+- Added `docs/VIDEO_TO_SKILL_AND_SENDS_PER_REACH_CHECKPOINT_v1.md` (2026-12-31, interim): two Muse custom skills installed from Box reference videos in folder `452187375869` and discovery-verified. `video_to_skill` turns a video, podcast, playlist, or course into an installed evidence-grounded skill with timestamped sources (method from `skill.mp4`, 26 s; the external Lum1104/video-to-skill repo code was not run or copied). `viral_sends_per_reach`, produced by applying it to `hits.mp4` (41 s), judges viral potential by sends per reach instead of follower count and requires a named sender/recipient pair before posting, adapted to cupang scripts. Script audit, published-video measurement, long-material runs, and `Lizard king anim.mp4` remain `VERIFICATION_REQUIRED`.
 - Added `docs/CUPANG_HIDDEN_SACRIFICE_STORY_CHECKPOINT_v1.md` (2026-12-29): owner-approved working structure for a roughly 6-minute hidden-sacrifice / misjudgment-to-revelation cupang story, “Ayahku Hampir Membunuh Cupangku.” The father is misjudged for secretly changing the betta's water; the reveal is gradual, logical daily care. Assistant-invented names/designs are placeholders only: production must use the owner's prepared character-model, object, and environment references, with exact file mapping, script, storyboard, generation, and audience performance still `VERIFICATION_REQUIRED`.
 - Added `docs/OPEN_OUTFIT_CHARACTER_REFERENCE_CHECKPOINT_v1.md` after the YG-01 yoga generation (2026-12-29): the sheet-outfit version was blocked when intermediate references were generated first, then passed unchanged when the owner's original character sheet was attached directly with neutral fitness-instruction framing, wide full-body shots, factual outfit wording, and the robe locked tied in place. Verified once; repeatability remains `VERIFICATION_REQUIRED`.
 - Added `docs/BANDARO_KETAPANG_CLIP01_CLIP02_COMPARATIVE_REVIEW_CHECKPOINT_v1.md` after reviewing Clip01.mp4 and Clip02.mp4 from Box against the Cupang/Bandaro scripts, creative direction, and DOLA standards. Both are approximately 10 s vertical product-promotion clips; full transcript, exact prompts/cuts, claim verification, and audience performance remain `VERIFICATION_REQUIRED`.
